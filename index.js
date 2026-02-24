@@ -1,5 +1,5 @@
 const {MongoClient} = require ('mongodb');
-url ="mongodb+srv://momojs:ZAza_25515839@learn-mongo-db.wjev3ca.mongodb.net/?appName=learn-mongo-db";
+url ="mongodb+srv://****************************************";
 const client = new MongoClient (url);
 
 const main = async() => {
